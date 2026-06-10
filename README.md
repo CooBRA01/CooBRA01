@@ -1,16 +1,28 @@
-## Hi there 👋
+# Ben Khedher Bassem
 
-<!--
-**CooBRA01/CooBRA01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+DevOps and Cloud Computing Engineering student focused on cloud-native infrastructure, automation, and platform engineering.
 
-Here are some ideas to get you started:
+I enjoy designing and improving systems that are reliable, scalable, and automation-driven.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I do
+
+- Build and learn with cloud and infrastructure technologies
+- Work on GitOps, CI/CD, and infrastructure as code
+- Support secure, observable, and automated platform workflows
+
+## Interests
+
+- Kubernetes
+- Azure AKS
+- Terraform
+- Python
+- Linux
+- Automation
+- Networking
+- Open-source technologies
+
+## Currently Exploring
+
+- Cloud-native architecture
+- Platform engineering
+- Observability and security for modern infrastructure
